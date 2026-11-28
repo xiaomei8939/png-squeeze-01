@@ -752,7 +752,9 @@ function compressImage(rgba, width, height) {
   const ranked = [];
   for (const form of forms) {
     let bestRaw = null, bestSize = Infinity;
-    for (const mode of [0, 2, 4, 'minsum']) {
+    const modes = [0, 2, 4, 'minsum'];
+    if (form.ct === 0) modes.push('brute');
+    for (const mode of modes) {
       const raw = filterImage(form.samples, width, height, form.bpp, mode);
       const size = deflateSync(raw, { level: 6 }).length;
       if (size < bestSize) { bestSize = size; bestRaw = raw; }
