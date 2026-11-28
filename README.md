@@ -23,13 +23,13 @@ A lossless PNG re-encoder for [make.fun](https://make.fun/bounty/png-squeeze-01-
 | i001 | 12,496 | 718 |
 | i002 | 51,852 | 706 |
 | i003 | 107,297 | 670 |
-| i004 | 110,875 | 665 |
+| i004 | 105,567 | 697 |
 | i005 | 16,552 | 742 |
 | i006 | 183,788 | 672 |
 | i007 | 60,935 | 701 |
 | i008 | 24,897 | 714 |
 
-**Total: 698,585** (house baseline fixed-paeth: 420,399). All 8 instances exact, byte-identical across two runs, ~5 s for the whole set.
+**Total: 702,588** (house baseline fixed-paeth: 420,399). All 8 instances exact, byte-identical across two runs, ~6 s for the whole set.
 
 ## License
 
